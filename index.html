@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <title>ALTINPOUSH | فروشگاه پوشاک و کفش</title>
+  <meta name="description" content="خرید پوشاک و کفش از فروشگاه آلتین‌پوش">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">ارسال به سراسر ایران | پشتیبانی و ثبت سفارش</div>
+  <header class="header">
+    <a class="logo" href="#"><span>ALTIN</span>POUSH</a>
+    <nav>
+      <a href="#new">جدیدترین‌ها</a><a href="#clothes">پوشاک</a><a href="#shoes">کفش</a><a href="#sale">شگفت‌انگیز</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="جستجو">⌕</button>
+      <button class="cart-btn" id="cartToggle">سبد خرید <b id="cartCount">۰</b></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">استایل تو، انتخاب تو</p>
+        <h1>برای هر روز،<br><em>یک انتخاب متفاوت</em></h1>
+        <p>جدیدترین پوشاک و کفش را با انتخابی هوشمندانه در آلتین‌پوش پیدا کن.</p>
+        <a class="gold-btn" href="#new">مشاهده محصولات</a>
+      </div>
+      <div class="hero-image" role="img" aria-label="استایل پوشاک و کفش">
+        <div class="hero-label">NEW SEASON <strong>2026</strong></div>
+      </div>
+    </section>
+
+    <section class="category-strip">
+      <a class="category-card clothing" href="#clothes"><span>01 / COLLECTION</span><strong>پوشاک</strong><small>دیدن مجموعه پوشاک ←</small></a>
+      <a class="category-card footwear" href="#shoes"><span>02 / COLLECTION</span><strong>کفش</strong><small>دیدن مجموعه کفش ←</small></a>
+    </section>
+
+    <section class="section" id="sale">
+      <div class="section-heading"><div><p class="eyebrow">LIMITED OFFERS</p><h2>پیشنهادهای شگفت‌انگیز</h2></div><a href="#products">مشاهده همه ←</a></div>
+      <div class="sale-banner"><div><span>فرصت محدود خرید</span><h3>انتخاب‌های خاص،<br>قیمت‌های جذاب</h3><a href="#products">خرید با تخفیف</a></div><b>SALE<br><strong>UP TO ۳۰٪</strong></b></div>
+    </section>
+
+    <section class="section" id="new">
+      <div class="section-heading"><div><p class="eyebrow">CURATED FOR YOU</p><h2>منتخب آلتین‌پوش</h2></div><div class="filters"><button class="filter active" data-filter="all">همه</button><button class="filter" data-filter="clothing">پوشاک</button><button class="filter" data-filter="shoes">کفش</button></div></div>
+      <div class="product-grid" id="products">
+        <article class="product" data-category="shoes" data-name="کتانی روزمره سفید">
+          <div class="product-image img-one"><span class="tag">جدید</span><button class="heart" aria-label="علاقه‌مندی">♡</button></div>
+          <div class="product-info"><small>کفش</small><h3>کتانی روزمره سفید</h3><div><b>۲٬۴۹۰٬۰۰۰ تومان</b><button class="add" data-product="کتانی روزمره سفید" data-price="2490000">+</button></div></div>
+        </article>
+        <article class="product" data-category="clothing" data-name="هودی مینیمال مشکی">
+          <div class="product-image img-two"><span class="tag">پرفروش</span><button class="heart" aria-label="علاقه‌مندی">♡</button></div>
+          <div class="product-info"><small>پوشاک</small><h3>هودی مینیمال مشکی</h3><div><b>۱٬۸۹۰٬۰۰۰ تومان</b><button class="add" data-product="هودی مینیمال مشکی" data-price="1890000">+</button></div></div>
+        </article>
+        <article class="product" data-category="shoes" data-name="کفش اسپرت مشکی">
+          <div class="product-image img-three"><span class="tag discount">٪۲۰ تخفیف</span><button class="heart" aria-label="علاقه‌مندی">♡</button></div>
+          <div class="product-info"><small>کفش</small><h3>کفش اسپرت مشکی</h3><div><b>۲٬۱۵۰٬۰۰۰ تومان</b><button class="add" data-product="کفش اسپرت مشکی" data-price="2150000">+</button></div></div>
+        </article>
+        <article class="product" data-category="clothing" data-name="تی‌شرت ساده کرم">
+          <div class="product-image img-four"><span class="tag">منتخب</span><button class="heart" aria-label="علاقه‌مندی">♡</button></div>
+          <div class="product-info"><small>پوشاک</small><h3>تی‌شرت ساده کرم</h3><div><b>۸۹۰٬۰۰۰ تومان</b><button class="add" data-product="تی‌شرت ساده کرم" data-price="890000">+</button></div></div>
+        </article>
+      </div>
+      <p class="demo-note">این محصولات و قیمت‌ها نمونه نمایشی هستند؛ قبل از انتشار باید با کالاها و قیمت‌های واقعی جایگزین شوند.</p>
+    </section>
+
+    <section class="newsletter">
+      <div><p class="eyebrow">STAY IN STYLE</p><h2>از انتخاب‌های تازه باخبر شو</h2><p>برای دریافت خبر محصولات جدید، ایمیل خود را وارد کن.</p></div>
+      <form id="newsletterForm"><input type="email" placeholder="ایمیل شما" required><button>ثبت</button></form>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#"><span>ALTIN</span>POUSH</a><p>فروشگاه آنلاین پوشاک و کفش</p><small>© 2026 ALTINPOUSH — تمامی حقوق محفوظ است.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer"><div class="drawer-head"><h3>سبد خرید</h3><button id="closeCart">✕</button></div><div id="cartItems" class="cart-items">سبد خرید شما خالی است.</div><div class="cart-total">جمع کل: <b id="cartTotal">۰ تومان</b></div><button class="checkout" id="checkout">ثبت سفارش (نمایشی)</button><p class="demo-note">ثبت سفارش آنلاین هنوز به درگاه و سامانه سفارش متصل نشده است.</p></aside>
+  <div class="search-panel" id="searchPanel"><input id="searchInput" placeholder="نام محصول را جستجو کن..."><button id="closeSearch">بستن</button></div>
+  <script src="app.js"></script>
+</body>
+</html>
